@@ -1,0 +1,3 @@
+timestamp,source,event,reference
+2026-01-01T15:35:00+05:30,SOC,Analyst opened case,CASE-DEMO-01
+2026-01-01T10:00:00Z,Application,Authentication alert,LOG-DEMO-01
